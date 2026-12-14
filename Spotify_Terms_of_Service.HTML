@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Terms of Use: Plain-Language Redesign (Student Project)</title>
+  <style>
+    :root {
+      --ink: #1f1d24;
+      --muted: #4a4755;
+      --paper: #ffffff;
+      --panel: #f1eef7;
+      --accent: #6d1bb1;
+      --rule: #cfc9d9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.7;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    header, nav, main, footer { max-width: 68ch; margin: 0 auto; padding: 0 1rem; }
+    h1, h2, h3 {
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    h1 { font-size: 2rem; margin: 2rem 0 .5rem; }
+    h2 { font-size: 1.5rem; margin: 2.5rem 0 .75rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+    h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
+    a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus { left: 1rem; top: 1rem; background: var(--paper); padding: .5rem 1rem; z-index: 10; }
+    .notice { background: var(--panel); border-left: 4px solid var(--accent); padding: .75rem 1rem; font-size: 1rem; }
+    .summary { background: var(--panel); border-left: 4px solid var(--accent); padding: 1rem 1.5rem; margin: 1.5rem 0; }
+    .summary h2 { border-top: 0; margin-top: 0; padding-top: 0; }
+    .summary li { margin-bottom: .6rem; }
+    .toc ol { padding-left: 1.25rem; }
+    .toc li { margin-bottom: .25rem; }
+    .source { color: var(--muted); font-size: .95rem; }
+    dl dt { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-weight: 700; margin-top: 1rem; }
+    dl dd { margin-left: 0; }
+    dfn { font-style: normal; }
+    .term { white-space: normal; }
+    li { margin-bottom: .4rem; }
+    footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 1px solid var(--rule); font-size: 1rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <!-- F-24: skip link + landmarks kept from the original page -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <!-- F-02: one consistent name for the document -->
+    <h1>Spotify Terms of Use: Plain-Language Redesign</h1>
+    <p class="notice">
+      Student project. This is not an official Spotify document and not legal advice.
+      Only the original Terms are binding:
+      <a href="https://www.spotify.com/us/legal/end-user-agreement/">Spotify Terms of Use (original)</a>.
+      Based on the Terms last updated September 4, 2026 and the
+      <a href="https://www.spotify.com/us/legal/privacy-policy/">Privacy Policy</a> effective July 1, 2026.
+    </p>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2 id="toc-heading" style="border-top:0;margin-top:1.5rem;padding-top:0;font-size:1.15rem;">On this page</h2>
+    <ol>
+      <li><a href="#summary">What you are agreeing to</a></li>
+      <li><a href="#data">Your data</a></li>
+      <li><a href="#content">Your content and the license you give</a></li>
+      <li><a href="#disputes">Disputes: what you give up</a></li>
+      <li><a href="#changes">How the terms can change</a></li>
+      <li><a href="#limits">When things go wrong</a></li>
+      <li><a href="#glossary">Glossary</a></li>
+    </ol>
+  </nav>
+
+  <main id="main">
+
+    <!-- F-03, F-08, F-11: the biggest consequences come first, not last -->
+    <section class="summary" aria-labelledby="summary">
+      <h2 id="summary">What you are agreeing to</h2>
+      <p>By using Spotify, you agree to all of this. Details are in the sections below.</p>
+      <ul>
+        <li><strong>Data:</strong> Spotify collects your account details, your listening and activity, and technical data, and uses it to train its recommendation and AI features. The details live in a separate Privacy Policy that is part of the agreement. <a href="#data">See your data</a>.</li>
+        <li><strong>Your content:</strong> You keep ownership, but Spotify gets a broad license that you cannot take back. <a href="#content">See your content</a>.</li>
+        <li><strong>Disputes:</strong> You cannot sue Spotify in front of a jury or join a class action. Most disputes go to <a href="#g-arbitration">arbitration</a>, one person at a time. <a href="#disputes">See disputes</a>.</li>
+        <li><strong>Changes:</strong> Spotify can change the Terms. If you keep using the service, you accept the change. <a href="#changes">See changes</a>.</li>
+        <li><strong>Limits:</strong> The service is provided "as is." If you are unhappy, your only remedy is to stop using it, and Spotify's <a href="#g-liability">liability</a> is capped. <a href="#limits">See limits</a>.</li>
+      </ul>
+    </section>
+
+    <!-- F-01: the Terms only link out; the summary below is pulled from the Privacy Policy so the answer is on this page -->
+    <section aria-labelledby="data">
+      <h2 id="data">Your data</h2>
+      <p>The original Terms do not say what data Spotify collects. They link to a separate
+        <a href="https://www.spotify.com/us/legal/privacy-policy/">Privacy Policy</a>,
+        which is part of the agreement you accept. This is a short summary of that policy.</p>
+
+      <h3>What Spotify collects</h3>
+      <dl>
+        <dt>When you sign up</dt>
+        <dd>Display name, email, password, phone number, date of birth, gender, country, and sometimes your street address. Premium Student also collects your school. If you use an age check, Spotify collects an estimated or confirmed age.</dd>
+        <dt>As you use the service</dt>
+        <dd>Your searches, streaming history, playlists, library, browsing history, settings, ad interactions, and prompts to AI features. Spotify also records technical data (IP address, device, browser, operating system, network type) and your general location, worked out from your IP address, language, or payment currency. Some features also use your device's motion sensors. Spotify draws conclusions about your age, interests, and preferences from this activity.</dd>
+        <dt>Only if you use certain features</dt>
+        <dd>Voice recordings, messages you send to other users, photos for an age check (deleted right after the check), payment details (Spotify never stores your full card number), surveys, customer service chats, and precise location (only with your permission).</dd>
+        <dt>From other companies</dt>
+        <dd>Sign-in services, apps and devices you connect, payment partners, technical partners, advertising and marketing partners (including their guesses about your interests), and companies Spotify acquires.</dd>
+      </dl>
+
+      <h3>How Spotify uses it</h3>
+      <p>To run the service and personalize recommendations, fix problems, keep the service secure, process payments, show you ads, and meet legal obligations. Spotify also uses your data to
+        <strong>build and train algorithms and machine learning models</strong>, including AI features such as AI DJ and AI playlist.</p>
+
+      <h3>Who sees it</h3>
+      <ul>
+        <li><strong>Other users</strong> can see your profile name, your photo if you upload one, your public playlists and posts, and your follower counts.</li>
+        <li><strong>Companies working with Spotify</strong> can receive data: service providers, payment partners, advertising and marketing partners, ticketing partners, podcast hosting platforms (for example your IP address when you play a podcast), and other Spotify group companies.</li>
+        <li><strong>Researchers</strong> receive data only in a form that does not name you.</li>
+        <li><strong>A buyer</strong> of Spotify's business could receive your data in a sale.</li>
+        <li><strong>Courts and authorities</strong> can receive data when Spotify believes it is necessary, for example for a legal order or to prevent serious harm.</li>
+        <li>Spotify says it does not share personal data with advertising partners for users under 18.</li>
+      </ul>
+
+      <h3>How long Spotify keeps it</h3>
+      <ul>
+        <li>Search queries are deleted after 90 days.</li>
+        <li>Streaming history is kept for as long as your account exists.</li>
+        <li>Some data is kept after you delete your account when the law requires it or for legal claims.</li>
+      </ul>
+
+      <h3>Your choices</h3>
+      <ul>
+        <li>Download a copy of your data from your account's privacy page.</li>
+        <li>Correct your information in your profile.</li>
+        <li>Ask Spotify to delete your data. There are exceptions, such as fraud prevention and legal duties.</li>
+        <li>Opt out of tailored ads using the Tailored Ads setting. If you do not have an account, use the "Your Privacy Choices" link on Spotify's website.</li>
+        <li>Withdraw consent where Spotify relies only on your consent.</li>
+        <li>Spotify says it will not treat you differently for using these rights. It cannot verify requests from people without an account.</li>
+      </ul>
+      <p>The <a href="https://www.spotify.com/us/legal/privacy-policy/">full Privacy Policy</a> has the details, including tables of what is shared with whom and why.</p>
+      <p class="source">Source: Spotify Privacy Policy (effective July 1, 2026), Sections 2 to 6, plus Terms Section 1 and Section 7.</p>
+    </section>
+
+    <!-- F-04: license stated in plain terms, with each legal adjective explained -->
+    <section aria-labelledby="content">
+      <h2 id="content">Your content and the license you give</h2>
+      <p>"Your content" means anything you post or upload: playlists, cover images, podcasts, messages, and feedback.</p>
+      <h3>What stays yours</h3>
+      <ul>
+        <li>You keep ownership of your content.</li>
+        <li>You are fully responsible for it. You promise you have the right to post it and that it does not break the law or anyone else's rights.</li>
+      </ul>
+      <h3>What Spotify gets</h3>
+      <p>You give Spotify a license to use your content in connection with the service. The license is:</p>
+      <ul>
+        <li><strong>Broad.</strong> Spotify can copy, show, play, translate, change, and share your content, and can make <a href="#g-derivative">new works based on it</a>.</li>
+        <li><strong><a href="#g-irrevocable">Irrevocable</a>.</strong> You cannot take it back, even if you delete the content or close your account.</li>
+        <li><strong>Worldwide and free.</strong> Spotify does not pay you.</li>
+        <li><strong><a href="#g-sublicensable">Sublicensable and transferable</a>.</strong> Spotify can pass these rights to other companies.</li>
+      </ul>
+      <h3>What else you give up</h3>
+      <ul>
+        <li>Where the law allows, you give up your <a href="#g-moral">moral rights</a>, such as being credited as the author.</li>
+        <li>Spotify can use any feedback or ideas you send without paying you.</li>
+        <li>Spotify can remove your content at any time, for any reason, without telling you.</li>
+        <li>Content you share may be public and may be re-shared by others on Spotify and across the web.</li>
+      </ul>
+      <p class="source">Original: Section 4 (User Content, Licenses that you grant to us).</p>
+    </section>
+
+    <!-- F-03, F-05, F-06, F-19: heading says what is lost; process shown as steps -->
+    <section aria-labelledby="disputes">
+      <h2 id="disputes">Disputes: what you give up</h2>
+      <p>If you have a legal problem with Spotify, you agree to settle it through
+        <a href="#g-arbitration">arbitration</a>, not in court. There is no judge or jury, and court review of the result is limited.</p>
+      <h3>What you give up</h3>
+      <ul>
+        <li>The right to a jury trial.</li>
+        <li>The right to join or start a <a href="#g-class">class action</a>. Claims must be brought by you alone.</li>
+      </ul>
+      <h3>How a dispute works</h3>
+      <ol>
+        <li><strong>Send written notice.</strong> Email <a href="mailto:tounotice@spotify.com">tounotice@spotify.com</a>. The notice must be personally signed and include your name, account email, username, address, what happened, the harm, and the specific relief you want.</li>
+        <li><strong>Wait 60 days.</strong> You and Spotify try in good faith to settle it. Either side can ask for a phone or video settlement conference.</li>
+        <li><strong>File for arbitration.</strong> If it is not settled, either side can start arbitration with National Arbitration and Mediation (NAM). Spotify pays all fees if it starts the case. If you start it, NAM's rules decide who pays.</li>
+      </ol>
+      <h3>Exceptions</h3>
+      <ul>
+        <li>Either side can use U.S. small claims court for an individual case.</li>
+        <li>Intellectual property disputes go to federal court in New York, NY.</li>
+        <li>Either side can ask a court for a temporary order while arbitration is pending.</li>
+        <li>You can still report problems to government agencies.</li>
+      </ul>
+      <h3>Other rules that affect you</h3>
+      <ul>
+        <li>New York law governs the Terms.</li>
+        <li>You must start any claim within one year of when you knew, or should have known, about the problem.</li>
+        <li>If 25 or more people with similar claims and the same lawyers file together, the cases proceed in stages, which can delay yours.</li>
+      </ul>
+      <p class="source">Original: Section 6 (Problems and Disputes), including the Arbitration Agreement.</p>
+    </section>
+
+    <!-- F-07, F-08: three different 30-day rules separated -->
+    <section aria-labelledby="changes">
+      <h2 id="changes">How the terms can change</h2>
+      <p>Spotify can change the Terms at any time. It tells you by "any reasonable means," such as posting the new version. For major changes it will also try to email you or show a message in the service.</p>
+      <p><strong>If you keep using Spotify after a change, you have accepted it.</strong> What you can do depends on your situation:</p>
+      <dl>
+        <dt>If you are a Premium subscriber and do not accept the change</dt>
+        <dd>Close your account before your renewal date, or within 30 days of the change taking effect, whichever comes first.</dd>
+        <dt>If the change is to the arbitration rules</dt>
+        <dd>You can reject that change by sending a personally signed email to <a href="mailto:tounotice@spotify.com">tounotice@spotify.com</a> within 30 days of the notice. This does not get you out of arbitration. You stay bound by the earlier arbitration rules. Only you can send this notice, not a lawyer or agent.</dd>
+        <dt>If the change is to the price</dt>
+        <dd>Spotify must tell you in advance. It starts at your next billing period. You can cancel before then to avoid it.</dd>
+      </dl>
+      <p class="source">Original: Section 7 (Changes) and Section 3 (Price and tax changes).</p>
+    </section>
+
+    <!-- F-11: liability cap moved out of all-caps block -->
+    <section aria-labelledby="limits">
+      <h2 id="limits">When things go wrong</h2>
+      <ul>
+        <li><strong>"As is."</strong> Spotify does not promise the service or content will be error-free, available, or safe from harmful files.</li>
+        <li><strong>Features and content can disappear.</strong> Spotify can change or remove features, songs, and other content without notice. It does not have to provide any specific content.</li>
+        <li><strong>Your only remedy is to stop using it.</strong> If you are unhappy with the service, the Terms say the sole remedy is to uninstall the software and stop using it.</li>
+        <li><strong>Spotify's liability is capped.</strong> It will not pay more than the greater of what you paid in the past 12 months, or $30. The cap does not apply to fraud, death, or personal injury where the law forbids limiting it.</li>
+        <li><strong>Spotify can end your access.</strong> It can suspend or end your account if it believes you broke the Terms, if it stops providing the service, or if the law requires. Usually you get no refund.</li>
+        <li><strong>Refund exception.</strong> If Spotify permanently discontinues a plan you prepaid for, you get back the unused part.</li>
+        <li><strong><a href="#g-indemnify">Indemnify</a>.</strong> You agree to cover Spotify's costs, including lawyers' fees, if your content, your actions, or your breach of the Terms leads to a claim against Spotify.</li>
+      </ul>
+      <p class="source">Original: Section 2 (Service limitations), Section 6 (Suspending and terminating, Warranty disclaimers, Limitation of liability, Indemnification).</p>
+    </section>
+
+    <!-- F-10, F-18: glossary as same-page links, works without JavaScript or hover -->
+    <section aria-labelledby="glossary">
+      <h2 id="glossary">Glossary</h2>
+      <dl>
+        <dt id="g-arbitration"><dfn>Arbitration</dfn></dt>
+        <dd>A private process where a neutral person (the arbitrator) decides a dispute instead of a court. There is no jury.</dd>
+        <dt id="g-class"><dfn>Class action</dfn></dt>
+        <dd>A lawsuit where one or a few people sue on behalf of a larger group. These Terms ban them.</dd>
+        <dt id="g-irrevocable"><dfn>Irrevocable</dfn></dt>
+        <dd>Cannot be cancelled or taken back.</dd>
+        <dt id="g-sublicensable"><dfn>Sublicensable</dfn></dt>
+        <dd>The license holder can give those same rights to someone else.</dd>
+        <dt id="g-derivative"><dfn>Derivative work</dfn></dt>
+        <dd>A new work built from an existing one, such as a remix, edit, or adaptation.</dd>
+        <dt id="g-moral"><dfn>Moral rights</dfn></dt>
+        <dd>A creator's rights to be named as the author and to object to changes that harm their reputation.</dd>
+        <dt id="g-liability"><dfn>Liability</dfn></dt>
+        <dd>Legal responsibility to pay for harm or losses.</dd>
+        <dt id="g-indemnify"><dfn>Indemnify</dfn></dt>
+        <dd>To repay someone for their losses and legal costs.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Redesign of the Spotify Terms of Use for a usability and accessibility class project.
+      Meaning summarized from the original; where the two differ, the original controls.
+      Read the full
+      <a href="https://www.spotify.com/us/legal/end-user-agreement/">original Terms</a>.</p>
+  </footer>
+</body>
+</html>
